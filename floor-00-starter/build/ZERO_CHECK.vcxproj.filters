@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\jtfai\Desktop\course_test\project\floor-00-starter\build\CMakeFiles\818305630c89dc719407969a7f9b40da\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7D07794E-B5C3-3B77-ADE1-FD1E51B133F7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
